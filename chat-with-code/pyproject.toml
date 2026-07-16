@@ -13,5 +13,5 @@ dependencies = [
     "nest-asyncio>=1.6.0",
     "pymilvus>=2.5.14",
     "python-dotenv>=1.1.1",
-    "streamlit>=1.47.0",
+    "streamlit>=1.54.0",
 ]
