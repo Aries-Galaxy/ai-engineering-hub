@@ -51,7 +51,7 @@ beta9==0.1.229
     # via beam-client
 betterproto-beta9==2.0.1
     # via beta9
-black==25.1.0
+black==26.3.1
     # via betterproto-beta9
 blinker==1.9.0
     # via streamlit
