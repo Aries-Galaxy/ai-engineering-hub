@@ -331,7 +331,7 @@ networkx==3.5
     # via llama-index-core
 newspaper3k==0.2.8
     # via llama-index-readers-web
-nltk==3.9.1
+nltk==3.10.0
     # via
     #   llama-index
     #   llama-index-core
